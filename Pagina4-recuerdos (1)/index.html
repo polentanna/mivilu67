@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuestros recuerdos · Para Vilu</title>
+<!-- Fuentes (requieren internet; si no hay, se usan las de respaldo) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Caveat:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.adventure-menu-return{position:fixed;z-index:9999;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #a8758d88;border-radius:28px;background:rgba(33,27,43,.86);color:#e5d4da;text-decoration:none;font:500 12px "DM Sans",sans-serif;letter-spacing:.03em;backdrop-filter:blur(8px);box-shadow:0 5px 20px #100c1b55;transition:.2s}
+.adventure-menu-return:hover{background:#49344f;color:#f5edf0;transform:translateY(-2px)}
+@media(max-width:500px){.adventure-menu-return{top:9px;left:9px;padding:8px 12px;font-size:11px}}
+</style>
+</head>
+<body>
+<a class="adventure-menu-return" href="../index.html">♡ Volver a las aventuras</a>
+<!-- Destellos y corazones decorativos de fondo (solo adorno) -->
+<span class="deco" style="--x:6%;--y:12%;--d:0.0s">✦</span><span class="deco" style="--x:92%;--y:8%;--d:0.7s">♥</span><span class="deco" style="--x:15%;--y:38%;--d:1.4s">✧</span><span class="deco" style="--x:88%;--y:35%;--d:2.0999999999999996s">✿</span><span class="deco" style="--x:4%;--y:62%;--d:2.8s">♥</span><span class="deco" style="--x:95%;--y:66%;--d:3.5s">✦</span><span class="deco" style="--x:10%;--y:88%;--d:4.199999999999999s">✿</span><span class="deco" style="--x:90%;--y:90%;--d:4.8999999999999995s">✧</span><span class="deco" style="--x:50%;--y:4%;--d:5.6s">✦</span><span class="deco" style="--x:48%;--y:95%;--d:6.3s">♥</span>
+<!-- Música: pon tu archivo en assets/music/ con el nombre musica.mp3 (también acepta .m4a, .ogg o .wav). Ver README -->
+<audio id="music" loop preload="auto">
+  <source src="assets/music/musica.mp3" type="audio/mpeg">
+  <source src="assets/music/musica.m4a" type="audio/mp4">
+  <source src="assets/music/musica.ogg" type="audio/ogg">
+  <source src="assets/music/musica.wav" type="audio/wav">
+</audio>
+<button class="music" id="musicBtn" type="button" aria-pressed="false">♪ Reproducir música</button>
+
+<header class="hero">
+  <h1>Nuestros recuerdos</h1>
+  <div class="orn" aria-hidden="true">❦ &nbsp;✦&nbsp; ♥ &nbsp;✦&nbsp; ❦</div>
+  <p>Cada linterna guarda un instante contigo, Vilu.<br>Toca una para encenderla y descubrir lo que escondía.</p>
+  <p class="counter" id="counter" aria-live="polite">Linternas encendidas: 0 de 30</p>
+</header>
+
+<!-- Las 30 linternas se generan desde js/script.js -->
+<main class="sky" id="sky" aria-label="Recuerdos"></main>
+
+<p class="finale" id="finale" hidden>Las encendiste todas. Y aun así, lo mejor de nosotros todavía no tiene foto.</p>
+
+<!-- Ventana ampliada -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden>
+  <div class="modal-card">
+    <button class="m-close" id="mClose" aria-label="Cerrar">&times;</button>
+    <div class="m-photo"><span class="tape" aria-hidden="true"></span><img id="mImg" alt=""></div>
+    <div class="m-text">
+      <time id="mDate"></time>
+      <h2 id="mTitle"></h2>
+      <p id="mMsg"></p>
+      <div class="m-nav">
+        <button id="mPrev" aria-label="Recuerdo anterior">&larr; Anterior</button>
+        <span id="mNum"></span>
+        <button id="mNext" aria-label="Recuerdo siguiente">Siguiente &rarr;</button>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/script.js"></script>
+<script>
+try{let seen=JSON.parse(localStorage.getItem('gioVilu_adventures_visited')||'[]');if(!seen.includes(4)){seen.push(4);localStorage.setItem('gioVilu_adventures_visited',JSON.stringify(seen));}}catch(e){}
+</script>
+</body>
+</html>
