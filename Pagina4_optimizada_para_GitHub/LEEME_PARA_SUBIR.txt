@@ -1,0 +1,9 @@
+PAGINA 4 OPTIMIZADA PARA GITHUB
+
+1. Descomprime este ZIP.
+2. Sube la carpeta completa "Pagina4-recuerdos (1)" al mismo nivel que las carpetas de las otras paginas del repositorio.
+3. No cambies los nombres de las carpetas ni de los archivos.
+4. Conserva index.html, css, js y assets (incluye las 30 imagenes y la musica).
+5. La ruta de regreso al menu ya apunta a ../index.html.
+
+Las fotografias se optimizaron para web (lado mayor maximo 2000 px, JPEG progresivo calidad 82).

@@ -1,0 +1,82 @@
+/* ===== PÁGINA 4 · Linternas colgantes (estética libro romántico / scrapbook) =====
+   Paleta: ciruela #30263D · violeta #49344F · malva #76536F · rosa apagado #A8758D · rosa empolvado #C69AAE
+           rosa papel #E5D4DA · papel claro #F5EDF0 · tinta #594A5C */
+:root{
+ --plum:#30263D;--violet:#49344F;--mauve:#76536F;--rose:#A8758D;--dust:#C69AAE;--paper:#F5EDF0;--paper2:#E5D4DA;--ink:#594A5C;
+ /* textura de papel (ruido sutil, SVG incrustado) */
+ --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .36 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;color:var(--paper);font-family:'DM Sans',system-ui,sans-serif;
+ background:radial-gradient(ellipse at 15% 0,#49344F 0,transparent 55%),radial-gradient(ellipse at 90% 100%,#76536F66 0,transparent 55%),radial-gradient(ellipse at 50% 50%,#3b2d48 0,transparent 70%),#30263D;background-attachment:fixed}
+/* destellos y corazones de fondo */
+.deco{position:fixed;left:var(--x);top:var(--y);z-index:0;color:var(--dust);font-size:18px;opacity:.5;pointer-events:none;animation:twinkle 4.5s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes twinkle{50%{opacity:.12;transform:scale(.7) rotate(20deg)}}
+.hero,.sky,.finale{position:relative;z-index:1}
+.hero{text-align:center;padding:60px 20px 26px}
+.hero h1{font:italic 500 clamp(2.4rem,7vw,4.4rem)/1.1 'Playfair Display',Georgia,serif;color:var(--paper2);text-shadow:0 3px 24px #0008}
+.orn{margin-top:10px;color:var(--dust);letter-spacing:.2em;font-size:1.1rem}
+.hero p{margin-top:12px;font:500 clamp(1.3rem,3.4vw,1.75rem)/1.35 'Caveat',cursive;color:var(--dust)}
+.hero .counter{display:inline-block;margin-top:18px;padding:7px 20px;border:1px dashed var(--rose);border-radius:99px;background:#49344Fcc;color:var(--paper2);font:400 .85rem 'DM Sans',sans-serif}
+.sky{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:0 30px;max-width:1120px;margin:0 auto;padding:0 22px 70px}
+
+/* Linterna de papel colgante: tapa superior, cuerpo ovalado con nervaduras, borla inferior y brillo.
+   Cada una cuelga de un hilo de largo distinto (--t). La foto vive dentro del cuerpo de la linterna. */
+.lantern{--t:40px;position:relative;margin-top:var(--t);padding:0;border:0;background:none;cursor:pointer;color:var(--paper2);font:inherit;
+ transform-origin:50% calc(var(--t) * -1);animation:sway 7s ease-in-out infinite;animation-delay:var(--d,0s)}
+.lantern::before{content:"";position:absolute;left:50%;bottom:calc(100% - 6px);width:1px;height:var(--t);background:linear-gradient(transparent,#C69AAEcc)}
+/* tapa superior (con aro para el hilo) */
+.lantern::after{content:"";position:absolute;top:-8px;left:50%;width:42%;height:16px;margin-left:-21%;border-radius:7px 7px 3px 3px;z-index:2;
+ background:var(--grain),linear-gradient(#A8758D,#76536F);box-shadow:0 2px 5px #0007,inset 0 1px 0 #E5D4DA66}
+.frame{display:block;aspect-ratio:1/1.14;position:relative;overflow:hidden;border-radius:50%/44%;border:3px solid var(--rose);
+ background:linear-gradient(160deg,#C69AAE,#76536F);box-shadow:0 0 22px #C69AAE55,inset 0 0 20px #30263Daa;transition:transform .4s,box-shadow .6s}
+.frame img{width:100%;height:100%;object-fit:cover;display:block;filter:blur(6px) brightness(.5) saturate(.6);transform:scale(1.12);transition:filter .7s,transform .7s}
+/* nervaduras de la linterna y resplandor interior */
+.frame::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+ background:radial-gradient(ellipse at 50% 55%,#F5EDF033,transparent 65%),repeating-linear-gradient(90deg,transparent 0 calc(25% - 1px),#A8758Dcc calc(25% - 1px) 25%)}
+.frame .spark{position:absolute;inset:0;z-index:2;display:grid;place-items:center;font-size:1.9rem;color:var(--paper2);text-shadow:0 0 14px var(--dust);transition:opacity .4s}
+.lantern:hover .frame,.lantern:focus-visible .frame{transform:scale(1.04);box-shadow:0 0 34px #E5D4DAaa}
+.lantern:focus-visible{outline:2px solid var(--dust);outline-offset:8px;border-radius:12px}
+/* encendida: la foto se revela y la linterna brilla */
+.lantern.seen .frame{border-color:var(--paper2);box-shadow:0 0 30px #E5D4DAaa,0 0 70px #C69AAE77,inset 0 0 22px #F5EDF055}
+.lantern.seen .frame img{filter:none;transform:none}
+.lantern.seen .spark{opacity:0}
+.lantern.seen .frame::after{content:"♥";position:absolute;left:50%;bottom:11%;transform:translateX(-50%);z-index:2;color:var(--paper);font-size:1.15rem;text-shadow:0 1px 6px #30263Dcc}
+/* base + borla + etiqueta manuscrita */
+.cap{display:block;margin-top:-1px;text-align:center;font:600 1.4rem/1.1 'Caveat',cursive;color:var(--paper2);text-shadow:0 2px 8px #000a}
+.cap::before{content:"";display:block;width:34%;height:44px;margin:0 auto 4px;border-radius:0 0 6px 6px;
+ background:linear-gradient(var(--mauve),var(--rose)) 50% 0/100% 12px no-repeat,
+  linear-gradient(#C69AAE,#C69AAE) 28% 100%/2px 30px no-repeat,linear-gradient(#E5D4DA,#E5D4DA) 40% 100%/2px 34px no-repeat,
+  linear-gradient(#C69AAE,#C69AAE) 50% 100%/2px 38px no-repeat,linear-gradient(#E5D4DA,#E5D4DA) 60% 100%/2px 34px no-repeat,
+  linear-gradient(#C69AAE,#C69AAE) 72% 100%/2px 30px no-repeat}
+.lantern:nth-child(3n+1){--t:30px}.lantern:nth-child(3n+2){--t:80px}.lantern:nth-child(3n){--t:130px}
+.lantern:nth-child(odd){--d:-2.5s}.lantern:nth-child(4n){--d:-4.5s}
+@keyframes sway{0%,100%{transform:rotate(-1.8deg)}50%{transform:rotate(1.8deg)}}
+
+.finale{text-align:center;max-width:600px;margin:0 auto 80px;padding:0 22px;font:600 clamp(1.6rem,4vw,2.1rem)/1.3 'Caveat',cursive;color:var(--paper2);animation:fade 1.5s}
+.finale::before{content:"❦ ✦ ♥ ✦ ❦";display:block;margin-bottom:10px;font:1rem 'DM Sans';letter-spacing:.3em;color:var(--dust)}
+.finale[hidden]{display:none}
+@keyframes fade{from{opacity:0}}
+/* Ventana ampliada: polaroid grande + nota de papel */
+.modal{position:fixed;inset:0;z-index:10;display:grid;place-items:center;padding:16px;background:radial-gradient(circle,#30263Df0,#1c1524f5);backdrop-filter:blur(5px);animation:fade .35s}
+.modal[hidden]{display:none}
+.modal-card{position:relative;display:grid;grid-template-columns:1fr 1fr;max-width:880px;width:100%;max-height:92vh;overflow:auto;border-radius:6px;background:linear-gradient(150deg,#49344F,#30263D);border:1px solid #A8758D88;box-shadow:0 30px 80px #000c;animation:pop .5s cubic-bezier(.2,.9,.3,1.15)}
+@keyframes pop{from{opacity:0;transform:translateY(24px) rotate(-1.5deg) scale(.94)}}
+.m-photo{position:relative;display:grid;place-items:center;padding:40px 28px}
+.m-photo .tape{position:absolute;top:26px;left:50%;width:84px;height:26px;margin-left:-42px;z-index:2;transform:rotate(-5deg);background:repeating-linear-gradient(90deg,#C69AAEcc 0 8px,#A8758Dcc 8px 16px);box-shadow:0 1px 4px #0006}
+.m-photo img{width:100%;max-width:340px;aspect-ratio:1/1.1;object-fit:cover;display:block;background:var(--mauve);border:12px solid var(--paper);border-bottom-width:46px;border-radius:3px;transform:rotate(-2.5deg);box-shadow:0 14px 30px #000a}
+.m-text{position:relative;padding:34px 28px 28px;margin:16px 16px 16px 0;display:flex;flex-direction:column;justify-content:center;gap:8px;border-radius:3px;color:var(--ink);
+ background:var(--grain),repeating-linear-gradient(transparent 0 33px,#C69AAE66 34px),var(--paper);transform:rotate(.8deg);box-shadow:0 10px 24px #0008}
+.m-text::before{content:"♥";position:absolute;top:10px;right:16px;color:var(--rose)}
+.m-text time{font:500 .85rem 'DM Sans',sans-serif;color:var(--rose)}
+.m-text h2{font:italic 500 2rem/1.15 'Playfair Display',Georgia,serif;color:var(--mauve)}
+.m-text p{font:500 1.7rem/34px 'Caveat',cursive;margin-top:6px}
+.m-nav{display:flex;align-items:center;justify-content:space-between;margin-top:14px;font:400 .85rem 'DM Sans',sans-serif}
+.m-nav button{cursor:pointer;color:var(--ink);background:transparent;border:1px solid var(--rose);border-radius:99px;padding:7px 14px;font:inherit;transition:background .25s}
+.m-nav button:hover{background:var(--paper2)}
+.m-close{position:absolute;top:10px;right:10px;z-index:3;width:38px;height:38px;padding:0;border-radius:50%;cursor:pointer;background:#30263Dcc;color:var(--paper2);border:1px solid var(--rose);font-size:1.4rem;line-height:1}
+.m-close:hover{background:var(--mauve)}
+.music{position:fixed;top:14px;right:14px;z-index:30;padding:9px 16px;border:1px solid var(--rose);border-radius:99px;background:var(--grain),#49344Fee;color:var(--paper2);font:500 .85rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 3px 12px #0008;transition:background .25s}
+.music:hover{background:var(--mauve)}
+.music.on{background:var(--rose);color:var(--plum)}
+@media(max-width:640px){.modal-card{grid-template-columns:1fr}.m-photo{padding:36px 22px 8px}.m-photo img{max-width:240px}.m-text{margin:8px 14px 16px}.sky{grid-template-columns:repeat(2,1fr);gap:0 18px;padding:0 14px 60px}.cap{font-size:1.2rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
