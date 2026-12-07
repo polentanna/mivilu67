@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="#171126" name="theme-color"/>
+  <title>
+   Gio &amp; Vilu &middot; Una aventura de dos
+  </title>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&amp;family=VT323&amp;display=swap" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+ <style>
+.adventure-menu-return{position:fixed;z-index:9999;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #a8758d88;border-radius:28px;background:rgba(33,27,43,.86);color:#e5d4da;text-decoration:none;font:500 12px "DM Sans",sans-serif;letter-spacing:.03em;backdrop-filter:blur(8px);box-shadow:0 5px 20px #100c1b55;transition:.2s}
+.adventure-menu-return:hover{background:#49344f;color:#f5edf0;transform:translateY(-2px)}
+@media(max-width:500px){.adventure-menu-return{top:9px;left:9px;padding:8px 12px;font-size:11px}}
+</style>
+</head>
+ <body>
+<a class="adventure-menu-return" href="../../../index.html">♡ Volver a las aventuras</a>
+  <div class="stars">
+  </div>
+  <main class="game-shell">
+   <header class="topbar">
+    <div class="players">
+     &hearts; GIO
+     <span class="versus">
+      ♡
+     </span>
+     VILU
+    </div>
+    <button class="music-toggle" id="musicToggle">
+     ♫
+     <span id="musicLabel">
+      M&Uacute;SICA: OFF
+     </span>
+    </button>
+   </header>
+   <section class="intro">
+    <p class="eyebrow">
+     ✧ UNA AVENTURA HECHA CON AMOR ✧
+    </p>
+    <h1>
+     GIO
+     <span>
+      &amp;
+     </span>
+     <br/>
+     VILU
+    </h1>
+    <p class="subtitle">
+     Ocho niveles, infinitos recuerdos.
+    </p>
+    <div class="pixel-rule">
+     <span>
+      &hearts;
+     </span>
+     <i>
+     </i>
+     <span>
+      ✦
+     </span>
+     <i>
+     </i>
+     <span>
+      &hearts;
+     </span>
+    </div>
+   </section>
+   <section class="game-panel" id="mapScreen">
+    <h2 class="section-title">
+     MAPA DE LA AVENTURA
+    </h2>
+    <p class="map-intro">
+     Eleg&iacute; un nivel y complet&aacute; cada desaf&iacute;o para desbloquear el siguiente. ♡
+    </p>
+    <div class="level-map" id="levelMap">
+    </div>
+    <p class="map-foot">
+     GIO &hearts; VILU &middot; CONTINUE? ALWAYS WITH YOU
+    </p>
+   </section>
+   <section class="game-panel" hidden="" id="playScreen">
+    <div class="board-heading">
+     <button class="reset-button" id="backMap">
+      &larr; MAPA
+     </button>
+     <span class="level" id="levelName">
+      NIVEL 01
+     </span>
+    </div>
+    <h2 class="section-title" id="gameTitle">
+    </h2>
+    <p class="map-intro" id="gameDesc">
+    </p>
+    <div class="mini-stats">
+     <span id="gameProgress">
+      0 / 1
+     </span>
+     <span id="gameHint">
+      &iexcl;Vos pod&eacute;s!
+     </span>
+    </div>
+    <div class="game-area" id="gameArea">
+    </div>
+   </section>
+   <section class="surprise" hidden="" id="finishScreen">
+    <div class="trophy">
+     ♡
+    </div>
+    <p class="eyebrow">
+     &iexcl;AVENTURA COMPLETADA!
+    </p>
+    <h2>
+     GIO &hearts; VILU
+    </h2>
+    <p>
+     Ocho niveles, ocho peque&ntilde;as aventuras y una historia que sigue escribi&eacute;ndose. Gracias por jugar conmigo. ♡
+    </p>
+    <div class="love-letter">
+     Vilu:
+     <br/>
+     <br/>
+     Si pudiera elegir una y otra vez, volver&iacute;a a encontrarte en cada nivel, en cada camino y en cada vida. Sos mi lugar favorito.
+     <br/>
+     <br/>
+     Con amor, Gio. ♡
+    </div>
+    <button class="start-button" id="replayAll">
+     VOLVER A JUGAR
+    </button>
+   </section>
+   <div class="match-message" hidden="" id="modal">
+    <div class="match-card">
+     <div class="match-sparkle">
+      ♡ ✦ ♡
+     </div>
+     <p class="eyebrow" id="modalEyebrow">
+      &iexcl;LO LOGRASTE!
+     </p>
+     <h2 id="modalTitle">
+      &iexcl;NIVEL COMPLETADO!
+     </h2>
+     <p id="modalText">
+     </p>
+     <button class="start-button" id="modalContinue">
+      CONTINUAR ♡
+     </button>
+    </div>
+   </div>
+   <footer>
+    HECHO CON &hearts; POR GIO &middot; PARA VILU
+    <br/>
+    <span class="footer-note">
+     UNA AVENTURA DE DOS ♡
+    </span>
+   </footer>
+  </main>
+  <audio id="backgroundMusic" loop="" preload="none" src="assets/music/cancion1.mp3">
+  </audio>
+  <style>
+   /* Cruceta del nivel 3: arriba, izquierda, centro, derecha y abajo */
+   .dpad {
+    display: grid !important;
+    grid-template-columns: 54px 54px 54px !important;
+    grid-template-rows: 48px 48px 48px !important;
+    gap: 4px !important;
+   }
+   .dpad [data-move="0,-1"] { grid-column: 2 !important; grid-row: 1 !important; }
+   .dpad [data-move="-1,0"] { grid-column: 1 !important; grid-row: 2 !important; }
+   .dpad .dpad-center { grid-column: 2 !important; grid-row: 2 !important; }
+   .dpad [data-move="1,0"] { grid-column: 3 !important; grid-row: 2 !important; }
+   .dpad [data-move="0,1"] { grid-column: 2 !important; grid-row: 3 !important; }
+   @media (max-width: 520px) {
+    .dpad {
+     grid-template-columns: 60px 60px 60px !important;
+     grid-template-rows: 54px 54px 54px !important;
+    }
+   }
+  </style>
+  <script>
+   // Cada nueva apertura comienza desde el nivel 1.
+   localStorage.setItem('gvUnlocked', '1');
+  </script>
+  <script src="script.js">
+  </script>
+  <script>
+   // Al terminar, volver al mapa sin bloquear los niveles ya desbloqueados.
+   // El progreso se reinicia al recargar la página mediante el script anterior.
+   document.getElementById('replayAll').onclick = () => {
+    renderMap();
+   };
+  </script>
+ <script>
+try{let seen=JSON.parse(localStorage.getItem('gioVilu_adventures_visited')||'[]');if(!seen.includes(3)){seen.push(3);localStorage.setItem('gioVilu_adventures_visited',JSON.stringify(seen));}}catch(e){}
+</script>
+</body>
+</html>
+

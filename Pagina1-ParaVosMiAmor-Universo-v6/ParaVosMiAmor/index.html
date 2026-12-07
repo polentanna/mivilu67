@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#17112f" />
+  <title>Tú eres mi Luna ♡</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky-glow glow-one"></div>
+  <div class="sky-glow glow-two"></div>
+  <div class="stars-layer" id="backgroundStars" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <button class="back-button" id="backButton" type="button">← Volver al menú</button>
+    <div class="top-label">UN PEQUEÑO UNIVERSO PARA VOS</div>
+    <button class="music-button" id="musicButton" type="button" aria-label="Activar música">♫ <span id="musicLabel">Música</span></button>
+  </header>
+
+  <main class="universe" id="universe">
+    <section class="intro">
+      <p class="eyebrow">EXPERIENCIA 01 · NUESTRO UNIVERSO</p>
+      <h1>Nuestro <em>universo</em> <span>♡</span></h1>
+      <p class="subtitle">Tú eres la Luna,<br>y yo soy una de las estrellas<br>que siempre quiere acompañarte.</p>
+      <div class="tiny-divider">✦　♡　✦</div>
+      <p class="instruction">Toca las estrellas para descubrir<br>lo que guardan para vos.</p>
+    </section>
+
+    <section class="moon-scene" aria-label="Una luna luminosa rodeada de estrellas">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="moon-halo"></div>
+      <button class="moon" id="moonButton" type="button" aria-label="Descubrir mensaje de la Luna">
+        <span class="moon-crater crater-one"></span><span class="moon-crater crater-two"></span>
+        <span class="moon-crater crater-three"></span><span class="moon-face"><i></i><i></i><b></b></span>
+        <span class="moon-blush blush-one"></span><span class="moon-blush blush-two"></span>
+      </button>
+      <div class="moon-caption">mi luna bonita</div>
+      <div class="shooting-star" id="shootingStar"></div>
+      <div class="interactive-stars" id="interactiveStars"></div>
+    </section>
+
+    <aside class="progress-card">
+      <span class="progress-icon">✦</span>
+      <span>Estrellas descubiertas</span>
+      <strong><span id="progressCount">0</span> / 10</strong>
+      <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+    </aside>
+
+    <div class="bottom-message">Aunque el cielo sea inmenso, mi estrella favorita siempre será la que me lleva hasta vos. ♡</div>
+  </main>
+
+  <div class="modal-backdrop" id="messageModal" aria-hidden="true">
+    <article class="message-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-modal" type="button" data-close aria-label="Cerrar">×</button>
+      <div class="modal-sparkle" id="modalIcon">✦</div>
+      <p class="modal-kicker" id="modalKicker">UN MENSAJE PARA VOS</p>
+      <h2 id="modalTitle">Una pequeña estrella</h2>
+      <p id="modalText" class="modal-text"></p>
+      <button class="soft-button" type="button" id="saveStarButton">Guardar en mi corazón ♡</button>
+    </article>
+  </div>
+
+  <div class="modal-backdrop" id="finalModal" aria-hidden="true">
+    <article class="message-card final-card" role="dialog" aria-modal="true" aria-labelledby="finalTitle">
+      <button class="close-modal" type="button" data-close>×</button>
+      <div class="final-constellation">✦　·　✧<br>　♡　✦　·<br>✧　　✦</div>
+      <p class="modal-kicker">DESCUBRISTE TODO MI CIELO</p>
+      <h2 id="finalTitle">Para mi Luna</h2>
+      <p class="modal-text">Quizás para el mundo seas una persona más, pero para mí eres esa Luna que hace que todo mi universo sea más bonito. Y si pudiera volver a elegir, volvería a ser una estrella para acompañarte.</p>
+      <p class="signature">Con todo mi cariño, tu estrellita ♡</p>
+      <button class="soft-button" type="button" data-close>Volver a nuestro universo</button>
+    </article>
+  </div>
+
+  <!-- MODAL ESPECIAL DE LA ESTRELLA FUGAZ -->
+  <div class="modal-backdrop" id="shootingStarModal" aria-hidden="true">
+    <article class="message-card" role="dialog"
+      aria-modal="true" aria-labelledby="shootingStarTitle">
+
+      <button class="close-modal" type="button"
+        data-close aria-label="Cerrar">×</button>
+
+      <div class="modal-sparkle">☄</div>
+
+      <p class="modal-kicker">UN DESEO QUE CRUZA EL UNIVERSO</p>
+
+      <h2 id="shootingStarTitle">Pedí un deseo, mi Luna ✨</h2>
+
+      <p class="modal-text">
+        Dicen que cuando pasa una estrella fugaz hay que pedir un deseo.
+        Yo ya pedí el mío hace tiempo: que nunca te falten motivos para
+        sonreír, que siempre encuentres luz incluso en tus días más
+        oscuros y que, de alguna manera, pueda seguir acompañándote
+        en cada uno de ellos. Porque entre tantas estrellas,
+        mi lugar favorito siempre será cerquita de vos. ♡
+      </p>
+
+      <button class="soft-button" type="button" data-close>
+        Guardar este deseo ♡
+      </button>
+
+    </article>
+  </div>
+
+  <audio id="backgroundMusic" src="assets/music/I knew it, I knew you - Taylor Swift - Toy Story 5.mp3" loop preload="none"></audio>
+  <script src="script.js"></script>
+<script>
+try{let seen=JSON.parse(localStorage.getItem('gioVilu_adventures_visited')||'[]');if(!seen.includes(1)){seen.push(1);localStorage.setItem('gioVilu_adventures_visited',JSON.stringify(seen));}}catch(e){}
+</script>
+</body>
+</html>

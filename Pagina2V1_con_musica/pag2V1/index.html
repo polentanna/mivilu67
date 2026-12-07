@@ -1,0 +1,710 @@
+
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>El libro de nuestra historia ♡</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&amp;family=DM+Sans:wght@400;500;600&amp;family=Playfair+Display:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+<style>
+.adventure-menu-return{position:fixed;z-index:9999;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #a8758d88;border-radius:28px;background:rgba(33,27,43,.86);color:#e5d4da;text-decoration:none;font:500 12px "DM Sans",sans-serif;letter-spacing:.03em;backdrop-filter:blur(8px);box-shadow:0 5px 20px #100c1b55;transition:.2s}
+.adventure-menu-return:hover{background:#49344f;color:#f5edf0;transform:translateY(-2px)}
+@media(max-width:500px){.adventure-menu-return{top:9px;left:9px;padding:8px 12px;font-size:11px}}
+</style>
+</head>
+<body>
+<a class="adventure-menu-return" href="../../index.html">♡ Volver a las aventuras</a>
+<div class="background-hearts" id="backgroundHearts"></div>
+<main class="container">
+<p class="top-message">Un pequeño lugar para guardar nuestra historia ♡</p>
+<section class="book">
+<!-- PORTADA -->
+<div class="cover" id="cover">
+<div class="cover-decoration">✧ ♡ ✧</div>
+<p class="cover-small">UN LIBRO ESCRITO CON AMOR</p>
+<h1>El libro de<br/>nuestra historia</h1>
+<div class="cover-heart">♡</div>
+<p class="cover-subtitle">
+                    Cada recuerdo tiene un lugar...
+                </p>
+<p class="cover-names">Vilu &amp; Gio</p>
+<button class="music-button" id="musicButton" type="button"
+                        aria-pressed="false" aria-label="Reproducir nuestra canción">
+                    <span class="music-button-icon" aria-hidden="true">♫</span>
+                    <span id="musicButtonText">Reproducir nuestra canción</span>
+                </button>
+                <audio id="bookMusic" preload="none">
+                    <source src="assets/music/cancion.mp3" type="audio/mpeg"/>
+                </audio>
+                <button class="open-button" id="openBook">
+                    Abrir nuestro libro ♡
+                </button>
+</div>
+<!-- INTERIOR -->
+<div class="inside" id="inside">
+<div class="book-header">
+<span>VILU &amp; GIO</span>
+<span>NUESTRA HISTORIA ♡</span>
+</div>
+<!-- CAPÍTULO 1 -->
+<article class="chapter active" data-chapter="0">
+<div class="page-top">
+<span>EL COMIENZO</span>
+<span class="page-number">01</span>
+</div>
+<h2>Donde todo comenzó</h2>
+<p class="chapter-subtitle">
+                        A veces, las historias más bonitas empiezan por casualidad...
+                    </p>
+<div class="separator">✧ ♡ ✧</div>
+<div class="story">
+<p>
+                            Nuestra historia comenzó gracias a una persona que teníamos en común:
+                            la super R. Todo empezó después de que la conociera en el día de los
+                            niños de 4.º grado. En algún momento de aquella conversación, me habló
+                            de una amiga suya que también era lesbiana, igual que yo. Esa amiga eras vos, Vilu.
+                        </p>
+<p>
+                            En ese entonces todavía no sabía quién eras realmente, ni mucho menos
+                            imaginaba que aquella mención tan casual terminaría convirtiéndose en
+                            el inicio de algo tan importante para mí. Simplemente eras una persona
+                            de la que había escuchado hablar, alguien que todavía no formaba parte de mi vida.
+                        </p>
+<p>
+                            Después llegó el SAP, el Servicio al Peregrino. Recuerdo que íbamos en
+                            el colectivo camino al puesto. Yo estaba sentada con Guille, la R estaba
+                            con Mafe y vos estabas sentada sola. En algún momento empezamos a jugar
+                            al impostor y, por alguna razón que todavía me causa gracia, te tocó
+                            ser impostora unas cinco veces.
+                        </p>
+<p>
+                            Entre las acusaciones, las risas y las partidas, empezamos a hablar
+                            un poquito más. Fue una forma bastante inesperada de conocernos,
+                            pero terminó siendo uno de esos pequeños momentos que después
+                            recordás con muchísimo cariño.
+                        </p>
+<p>
+                            También recuerdo tu voz. Me parecía demasiado relajante, tenía algo
+                            que me transmitía tranquilidad. Y, sinceramente, resultaste ser mucho
+                            más agradable de lo que había imaginado antes de conocerte.
+                            Me alegra muchísimo que aquella primera impresión se haya convertido
+                            en todo lo que vino después.
+                        </p>
+<p>
+                            En ese momento no sabía qué lugar ibas a ocupar en mi vida.
+                            No sabía que iba a terminar esperando tus mensajes, buscando
+                            momentos para verte o guardando tantos recuerdos a tu lado.
+                            Pero ahora, mirando hacia atrás, me parece precioso pensar
+                            que todo comenzó con una presentación, un viaje en colectivo
+                            y un juego de impostor.
+                        </p>
+</div>
+<div class="photo-area">
+<div class="tape"></div>
+<div class="polaroid">
+<img alt="Nuestro recuerdo del SAP" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" src="assets/images/recuerdo-sap.jpg"/>
+<div class="photo-placeholder">
+<span>♡</span>
+<p>Nuestro primer recuerdo</p>
+</div>
+<p class="photo-caption">
+                                Un viaje, una partida de impostor y el comienzo de algo muy bonito.
+                                Todavía me acuerdo de las cinco veces que te tocó ser impostora JAJAJA ♡
+                            </p>
+</div>
+<span class="photo-date">06 · 12</span>
+</div>
+<p class="signature">
+                        Con cariño, tu estrellita, Gio ♡
+                    </p>
+</article>
+<!-- CAPÍTULO 2 -->
+<article class="chapter" data-chapter="1">
+<div class="page-top">
+<span>LOS PRIMEROS ACERCAMIENTOS</span>
+<span class="page-number">02</span>
+</div>
+<h2>Entre mensajes y miradas</h2>
+<p class="chapter-subtitle">
+                        Poco a poco empezaste a formar parte de mis días.
+                    </p>
+<div class="separator">✧ ♡ ✧</div>
+<div class="story">
+<p>
+                            Después de aquel primer encuentro, tuvimos una salida con la R e Isa.
+                            Recuerdo que fue una de esas ocasiones en las que empecé a prestarte
+                            más atención. Y cómo olvidarme de que lo primero que me llamó la
+                            atención fue tu pecho JAJAJA. No sé si fue una manera muy elegante
+                            de empezar a fijarme en vos, pero bueno, cada quien tiene sus prioridades.
+                        </p>
+<p>
+                            También recuerdo que terminé derramando mi milkshake. Una situación
+                            bastante desafortunada, especialmente porque había unas chicas de
+                            2.º básico cerca y, en cuestión de segundos, perdí toda la poca aura
+                            que había conseguido acumular. Definitivamente, no fue mi momento
+                            más brillante.
+                        </p>
+<p>
+                            Unos días después me seguiste en TikTok y empezamos a hablar un poco
+                            más. De a poco, las conversaciones dejaron de ser solamente
+                            intercambios casuales y empezamos a conocernos de verdad.
+                            Después pasamos a WhatsApp, donde tuvimos todavía más oportunidades
+                            de hablar y compartir cosas.
+                        </p>
+<p>
+                            Llegó febrero y con él el campamento de animadores. Recuerdo que
+                            en algún momento empezaste a decir que yo gustaba de vos o que
+                            entre nosotras había algo más. No sé exactamente qué pasaba
+                            por tu cabeza en aquel entonces, pero es gracioso pensar que
+                            ya estabas sospechando algo antes de que yo misma pudiera
+                            entender bien lo que sentía.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="El campamento de animadores" loading="lazy" src="assets/images/pag2campa.jpg"/><p class="photo-caption">Un recuerdo de aquel campamento ♡</p></div></div></div>
+<p>
+                            Cuando comenzaron las clases, empezamos a acercarnos todavía más.
+                            Venías a mis clases, me buscabas durante los recreos y encontrabas
+                            cualquier oportunidad para pasar un rato conmigo. Aunque después
+                            te quejaras con tus amigas porque eras vos la que siempre tenía
+                            que venir a buscarme, seguías haciéndolo.
+                        </p>
+<p>
+                            Y aunque quizás en ese momento no te lo decía, me gustaba muchísimo
+                            que lo hicieras. Me gustaba encontrarme con vos, verte aparecer
+                            y saber que, entre todas las cosas que podías estar haciendo,
+                            habías decidido acercarte un ratito a mí.
+                        </p>
+<p>
+                            Sin darnos cuenta, empezamos a construir una costumbre.
+                            Poco a poco, hablar con vos se volvió parte de mis días
+                            y verte se convirtió en algo que esperaba con ganas.
+                            Todavía no teníamos una historia definida, pero ya estábamos
+                            acumulando momentos que terminarían siendo importantes para las dos.
+                        </p>
+</div>
+<p class="signature">
+                        Y así, poquito a poquito, te fuiste acercando a mí. ♡
+                    </p>
+</article>
+<!-- CAPÍTULO 3 -->
+<article class="chapter" data-chapter="2">
+<div class="page-top">
+<span>ANTES DE SER NOSOTRAS</span>
+<span class="page-number">03</span>
+</div>
+<h2>Antes de llamarnos novias</h2>
+<p class="chapter-subtitle">
+                        Entre dudas, momentos raros y sentimientos que crecían.
+                    </p>
+<div class="separator">✧ ♡ ✧</div>
+<div class="story">
+<p>
+                            El 31 de marzo tuvimos nuestra primera salida a solas.
+                            Fue uno de esos días que recuerdo especialmente porque,
+                            por primera vez, tuvimos bastante tiempo para nosotras.
+                            Hablamos durante horas, compartimos un montón de cosas
+                            y casi sin darnos cuenta se nos fue la tarde hasta
+                            que llegó el atardecer.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra primera salida a solas" loading="lazy" src="assets/images/pag3salidasolas.jpg"/><p class="photo-caption">Nuestra primera salida a solas ♡</p></div></div></div>
+<p>
+                            Me gustó poder conocerte desde otra perspectiva,
+                            sin tantas personas alrededor y sin tener que depender
+                            de una conversación grupal. Fue lindo descubrir que
+                            podía pasar tanto tiempo hablando con vos y que aun así
+                            siempre parecía quedar algo más por contar.
+                        </p>
+<p>
+                            En abril tuvimos uno de nuestros primeros pequeños dramas.
+                            Recuerdo que después de ver a mi ex me entró cierta nostalgia
+                            y terminé compartiendo con vos lo que estaba sintiendo.
+                            No imaginaba que eso te iba a poner triste, pero entiendo
+                            que pudo haberte afectado.
+                        </p>
+<p>
+                            Después de aquello, las cosas se pusieron un poquito complicadas.
+                            Entre conversaciones, sentimientos y algunas vueltas,
+                            terminé consiguiendo que me confesaras lo mucho que te gustaba.
+                            Y, aunque ahora lo recuerdo con cariño, en aquel momento
+                            terminé rechazándote.
+                        </p>
+<p>
+                            Lo curioso es que, a pesar de eso, seguimos hablando.
+                            No dejamos de buscarnos ni de compartir momentos.
+                            Nuestra historia todavía no tenía el nombre que tendría
+                            más adelante, pero de alguna manera seguíamos eligiendo
+                            mantenernos cerca.
+                        </p>
+<p>
+                            Después llegó San Juan. Entre todas las cosas que pasaron,
+                            terminé casándome con tres personas, y vos estabas entre ellas.
+                            Una boda bastante concurrida, por decirlo de alguna manera.
+                            También tuvimos aquel pequeño beso que vos calificaste
+                            como mediocre. No voy a discutir tu evaluación, aunque
+                            considero que merecía una calificación un poquito mejor.
+                        </p>
+<p>
+                            Más adelante, durante el Mundial, empezamos a compartir
+                            muchas tardes después de clases mirando los partidos
+                            en la pantalla pública. Esos ratitos se fueron convirtiendo
+                            en una parte muy linda de nuestros días.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestros momentos durante el Mundial" loading="lazy" src="assets/images/pag3mundial.jpg"/><p class="photo-caption">Una de aquellas tardes del Mundial ♡</p></div></div></div>
+<p>
+                            Recuerdo especialmente cómo buscabas tocar mi mano,
+                            como si quisieras despertar algo en mí sin tener que
+                            decirlo directamente. Eran gestos pequeños, pero para mí
+                            significaban muchísimo. A veces una simple caricia
+                            puede decir más que una conversación entera.
+                        </p>
+<p>
+                            Después del partido de Alemania nos quedamos hasta
+                            bastante tarde. Y fue entonces cuando tuvimos aquel beso
+                            que, por fin, estuvo mucho mejor que el anterior.
+                            Aunque primero tuviste que quejarte de que tenía los
+                            labios secos y yo tuve que insistir un poquito.
+                            Una combinación bastante particular, pero definitivamente
+                            un recuerdo que no quiero olvidar.
+                        </p>
+</div>
+<p class="signature">
+                        Todavía estábamos descubriendo lo que sentíamos. ♡
+                    </p>
+</article>
+<!-- CAPÍTULO 4 -->
+<article class="chapter" data-chapter="3">
+<div class="page-top">
+<span>EL MES MÁS ESPECIAL</span>
+<span class="page-number">04</span>
+</div>
+<h2>El comienzo de nuestro nosotras</h2>
+<p class="chapter-subtitle">
+                        Julio, el mes en que nuestra historia cambió.
+                    </p>
+<div class="separator">✧ ♡ ✧</div>
+<div class="story">
+<p>
+                            Julio fue, sin duda, uno de los meses más importantes
+                            de nuestra historia. Fue el momento en el que dejamos
+                            de ser solamente dos personas que se gustaban para
+                            empezar a construir algo juntas.
+                        </p>
+<p>
+                            Durante la primera semana de las vacaciones de invierno
+                            llegó el campamento de invierno de TECHO. Era una actividad
+                            a la que te había prometido acompañarte desde febrero,
+                            así que finalmente llegó el momento de cumplir aquella promesa.
+                        </p>
+<p>
+                            No sabía exactamente cuánto iba a significar para mí
+                            compartir esos días con vos. Pero esa noche terminó
+                            convirtiéndose en uno de los recuerdos más especiales
+                            que tengo de nuestra historia. Estar juntas durante
+                            tanto tiempo, compartir el espacio, las conversaciones
+                            y esos momentos en los que parecía que el resto del
+                            mundo quedaba un poquito más lejos hizo que me sintiera
+                            mucho más cerca de vos.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestro campamento de TECHO" loading="lazy" src="assets/images/pag4techo.jpg"/><p class="photo-caption">Un recuerdo de aquella noche en TECHO ♡</p></div></div></div>
+<p>
+                            Recuerdo especialmente la confianza que compartimos.
+                            La manera en la que nos fuimos acercando, cómo me
+                            guiabas con tus manos y cómo cada pequeño gesto hacía
+                            que me sintiera cómoda y querida a tu lado.
+                            Fue una noche en la que descubrí una cercanía distinta,
+                            mucho más profunda que la que habíamos tenido hasta entonces.
+                        </p>
+<p>
+                            No se trató solamente de estar juntas, sino de sentir
+                            que podía confiar en vos, que podía dejar de pensar
+                            tanto y simplemente disfrutar de tenerte cerca.
+                            Me gustó descubrir esa parte de nuestra relación
+                            en la que la confianza, el cariño y la complicidad
+                            empezaban a ocupar un lugar todavía más grande.
+                        </p>
+<p>
+                            Creo que esa noche marcó un antes y un después para mí.
+                            Me hizo darme cuenta de cuánto significabas y de lo
+                            mucho que quería seguir compartiendo momentos así con vos.
+                            Fue una de esas experiencias que guardás con especial
+                            cariño porque no solamente recordás lo que pasó,
+                            sino también cómo te hizo sentir.
+                        </p>
+<p>
+                            Y después de todo aquello, llegó el 8 de julio.
+                            Finalmente nos convertimos en novias. Recuerdo que
+                            tuve que insistirte bastante porque, según yo,
+                            si no aceptabas, entonces éramos "solo amigas
+                            y nada más que amigas". Una negociación sentimental
+                            bastante cuestionable, pero que terminó funcionando.
+                        </p>
+<p>
+                            Ese día comenzó oficialmente nuestro "nosotras".
+                            Puede parecer una fecha más en el calendario para
+                            cualquiera, pero para mí significa muchísimo.
+                            Es el día en que empezamos a darle un nombre a todo
+                            lo que veníamos construyendo desde hacía meses.
+                        </p>
+<p>
+                            La semana siguiente fuimos a ver Toy Story.
+                            También fue la primera vez que escuché aquella
+                            canción de Taylor Swift que terminó teniendo
+                            un significado especial para mí. Me gusta pensar
+                            que algunas canciones llegan a nuestra vida
+                            en momentos determinados y que, desde entonces,
+                            quedan asociadas a una persona o a un recuerdo.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra salida para ver Toy Story" loading="lazy" src="assets/images/pag4toystory.jpg"/><p class="photo-caption">Nuestra salida para ver Toy Story ♡</p></div></div></div>
+<p>
+                            Y así fue como julio nos regaló mucho más que
+                            unas vacaciones de invierno: nos regaló una noche
+                            que siempre voy a recordar, una fecha para celebrar
+                            y el comienzo oficial de nuestra relación.
+                        </p>
+</div>
+<div class="memory-note">
+<p class="note-title">Una fecha que siempre voy a guardar...</p>
+<p>08 · 07 · El día en que empezamos a ser oficialmente nosotras. ♡</p>
+</div>
+<p class="signature">
+                        Mi recuerdo favorito de un mes que nunca voy a olvidar. ♡
+                    </p>
+</article>
+<!-- CAPÍTULO 5 -->
+<article class="chapter" data-chapter="4">
+<div class="page-top">
+<span>NUESTROS RECUERDOS</span>
+<span class="page-number">05</span>
+</div>
+<h2>Un montón de primeras veces</h2>
+<p class="chapter-subtitle">
+                        Películas, salidas, cumpleaños y muchos momentos juntas.
+                    </p>
+<div class="separator">✧ ♡ ✧</div>
+<div class="story">
+<p>
+                            Después de julio, nuestra historia empezó a llenarse
+                            de salidas, cumpleaños, películas, comidas y pequeños
+                            momentos que quizás parecían simples, pero que para mí
+                            fueron construyendo una colección enorme de recuerdos.
+                        </p>
+<p>
+                            A finales de julio, mi abuela te invitó a la celebración
+                            del Divino Niño. Me gustó que pudieras compartir ese
+                            momento con mi familia y formar parte de algo que
+                            también era importante para mí.
+                        </p>
+<p>
+                            Después fuimos a la capilla de tu abuela para Santa Librada.
+                            Y recuerdo especialmente el beso que nos dimos afuera
+                            de la capilla. Es curioso cómo algunos lugares terminan
+                            quedándose asociados a una persona, y ahora ese sitio
+                            también forma parte de nuestros recuerdos.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra visita a la capilla" loading="lazy" src="assets/images/pag5capilla.jpg"/><p class="photo-caption">Un recuerdo de la capilla ♡</p></div></div></div>
+<p>
+                            Antes de que terminaran las vacaciones de invierno,
+                            fuimos al museo con la idea de ver unas piezas griegas
+                            que supuestamente estaban allí. Al final no encontramos
+                            exactamente lo que esperábamos, pero eso no impidió
+                            que pasáramos un buen rato.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra salida al museo" loading="lazy" src="assets/images/pag5museo.jpg"/><p class="photo-caption">Nuestra visita al museo ♡</p></div></div></div>
+<p>
+                            Después fuimos a ese restaurante de comida turca
+                            que me habías recomendado. Vos me copiaste en la comida.
+                            Luego despues de tanto tiempo sin saborear mi comida favorita
+                            y cuando ya estábamos pensando en pedir
+                            algo más, apareció mi mamá y nos interrumpió
+                            el momento. Una verdadera tragedia gastronómica.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra salida a comer comida turca" loading="lazy" src="assets/images/pag5tucum1.jpg"/><p class="photo-caption">Una salida para compartir nuestra comida favorita ♡</p></div></div><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra salida a comer comida turca" loading="lazy" src="assets/images/pag5tucum2.jpg"/><p class="photo-caption">Otro recuerdo de aquella comida ♡</p></div></div><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra salida a comer comida turca" loading="lazy" src="assets/images/pag5tucum3.jpg"/><p class="photo-caption">Un momento más de aquella salida ♡</p></div></div></div>
+<p>
+                            El 30 de julio tuvimos otra salida especial:
+                            fuimos por primera vez al cine Cerroalto.
+                            Vimos Spider-Man y recuerdo que disfruté muchísimo
+                            estar a tu lado. Me gustaba tenerte cerca, compartir
+                            la película y hasta esas pequeñas cosas que quizás
+                            normalmente pasarían desapercibidas, como el olor
+                            de tu cabello.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra salida al cine para ver Spider-Man" loading="lazy" src="assets/images/pag5spiderman.jpg"/><p class="photo-caption">Nuestra primera vez viendo Spider-Man juntas ♡</p></div></div></div>
+<p>
+                            Después fuimos a McDonald's. Me compré una Signature
+                            grande y, como era de esperarse, me la terminé toda.
+                            No sé si eso cuenta como un logro, pero definitivamente
+                            es un dato importante para la historia.
+                        </p>
+<p>
+                            El 2 de agosto llegó tu cumpleaños. Habíamos planeado
+                            ir al cine de Villamorra, pero Leryns dijo que la
+                            película era "popó", así que finalmente no la vimos.
+                            En lugar de eso, nos quedamos hablando y compartiendo
+                            el día.
+                        </p>
+<p>
+                            También te regalé aquel Snoopy giovannizado,
+                            con su remerita de colores parecidos a los de
+                            un caramelo. Me parecía una forma linda de darte
+                            algo que tuviera un poquito de mí. Además,
+                            nos encontramos con Cecsi y terminamos comiendo churros.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Un recuerdo de nuestro día juntas" loading="lazy" src="assets/images/pag5mimo1.jpg"/><p class="photo-caption">Un pequeño recuerdo de aquel día ♡</p></div></div><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Un recuerdo de nuestro día juntas" loading="lazy" src="assets/images/pag5mimo2.jpg"/><p class="photo-caption">Otro recuerdo para guardar ♡</p></div></div></div>
+<p>
+                            En agosto también fuimos a ver Odisea. Fue una
+                            película larguísima y hasta comimos dentro del cine y no pororó.
+                            Otro de esos planes que terminan siendo especiales
+                            no necesariamente por lo que hacemos, sino por
+                            la persona con la que los compartimos.
+                            
+                        </p>
+<p>
+                            Llegó septiembre y participamos en la colecta de TECHO
+                            frente a Villamorra, junto con la super Viky y algunos
+                            randoms del Sale. Fue otro momento compartido entre
+                            actividades, conversaciones y personas que forman
+                            parte de nuestro entorno.
+                        </p>
+<p>
+                            El 21 de septiembre te regalé flores. Quería tener
+                            un detalle con vos y hacerte sentir especial,
+                            porque me encanta poder demostrarte lo importante
+                            que sos para mí.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Las flores que te regalé" loading="lazy" src="assets/images/pag5flores1.jpg"/><p class="photo-caption">Un detalle para vos ♡</p></div></div><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Las flores que te regalé" loading="lazy" src="assets/images/pag5flores2.jpg"/><p class="photo-caption">Porque merecés flores y mucho más ♡</p></div></div></div>
+<p>
+                            El 23 de septiembre tuvimos una cita muy bonita donde comimos pollito de KFC de forma muy acaramelada
+                            recuerdo que nos alimentabamos la una a la otra de forma muy cute y para mejorarlo todo aparecio un fokim mimo alvvvvvvv.
+                            Para mi esa salida fue una muy significativa por el cariño que pude sentir comiendo junto a ti.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestro beso en la cita" loading="lazy" src="assets/images/pag5besopasionado.jpg"/><p class="photo-caption">Un beso que quedó en el recuerdo ♡</p></div></div></div>
+<p>
+                            El 25 de septiembre fuimos a la Poli para la reunión
+                            de cohetería. Fue otra de esas ocasiones en las que
+                            nuestras actividades y nuestros intereses se
+                            mezclaron para poder pasar un ratito mas juntas.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra reunión de cohetería" loading="lazy" src="assets/images/pag5coheteria.jpg"/><p class="photo-caption">Compartiendo también nuestros intereses ♡</p></div></div></div>
+<p>
+                            Septiembre también fue un mes bastante ocupado
+                            para mí por todo lo relacionado con la Expotec.
+                            Hubo días en los que no pudimos salir tanto ni
+                            compartir el tiempo que nos hubiera gustado.
+                            Pero quiero agradecerte por seguir acompañándome
+                            incluso cuando no podías estar físicamente conmigo.
+                        </p>
+<p>
+                            Me hizo bien saber que estabas ahí, que me apoyabas
+                            y que entendías que estaba atravesando una etapa
+                            en la que tenía muchas cosas que resolver.
+                            A veces acompañar también significa tener paciencia,
+                            comprender los tiempos de la otra persona y seguir
+                            demostrando cariño incluso a la distancia.
+                        </p>
+</div>
+<p class="signature">
+                        Gracias por convertir tantos días comunes en recuerdos especiales. ♡
+                    </p>
+</article>
+<!-- CAPÍTULO 6 -->
+<article class="chapter" data-chapter="5">
+<div class="page-top">
+<span>LO QUE SIGNIFICÁS PARA MÍ</span>
+<span class="page-number">06</span>
+</div>
+<h2>Gracias por acompañarme</h2>
+<p class="chapter-subtitle">
+                        Incluso en los días en los que el tiempo no alcanzaba.
+                    </p>
+<div class="separator">✧ ♡ ✧</div>
+<div class="story">
+<p>
+                            Los últimos meses estuvieron llenos de actividades,
+                            compromisos y momentos importantes. No siempre
+                            pudimos pasar tanto tiempo juntas como queríamos,
+                            pero eso no significa que hayas estado menos
+                            presente en mi vida.
+                        </p>
+<p>
+                            En octubre llegó mi cumpleaños y, antes de eso,
+                            tuvimos una salida muy linda. Pasamos toda una
+                            tarde juntas, fuimos a Asadito Store y después
+                            vimos un poquito de Voces antes de que tuvieramos
+                            que tomar el colectivo para ir a Concepción
+                            por la competencia.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestro viaje a Concepción" loading="lazy" src="assets/images/pag6concep1.jpg"/><p class="photo-caption">Un recuerdo de nuestro viaje a Concepción ♡</p></div></div><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestro viaje a Concepción" loading="lazy" src="assets/images/pag6concep2.jpg"/><p class="photo-caption">Otro momento de aquel viaje ♡</p></div></div><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestro viaje a Concepción" loading="lazy" src="assets/images/pag6concep3.jpg"/><p class="photo-caption">Un recuerdo más para guardar ♡</p></div></div></div>
+<p>
+                            Esa competencia también terminó siendo un
+                            recuerdo importante. Vos conseguiste la medalla
+                            de plata en Matemáticas 1 y yo obtuve la de
+                            bronce en Matemáticas 2. Me puso muy contenta
+                            poder compartir esa experiencia y celebrar
+                            nuestros logros, cada una desde su esfuerzo.
+                        </p>
+<p>
+                            Después llegaron mi Expotec y mi cumpleaños,
+                            y apenas dos días más tarde también tuviste tu
+                            FECYTEC. Fueron días bastante intensos para
+                            las dos, con muchas cosas que preparar,
+                            responsabilidades y actividades que ocupaban
+                            buena parte de nuestro tiempo.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Tu FECYTEC" loading="lazy" src="assets/images/pag6fecy.jpg"/><p class="photo-caption">Un recuerdo de tu FECYTEC ♡</p></div></div></div>
+<p>
+                            También empecé con los ensayos de danza para
+                            la UD. Eso hizo que dejáramos de tener aquella
+                            costumbre de volver juntas después de clases.
+                            Quizás parezca un detalle pequeño, pero para mí
+                            esos trayectos eran una parte muy linda de
+                            nuestros días.
+                        </p>
+<p>
+                            Unos días antes del evento también celebramos
+                            el cumpleaños de Vik. Pasamos un rato en
+                            Pizza Hut y pudimos compartir otro momento
+                            juntas entre tantas actividades.
+                        </p>
+<p>
+                            Después llegó mi UD y quiero agradecerte
+                            especialmente por cómo me acompañaste.
+                            Me hiciste sentir apoyada y querida en un
+                            momento que era importante para mí.
+                            Me gustó saber que estabas ahí, compartiendo
+                            conmigo algo que me había llevado tanto
+                            esfuerzo prepararme.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Mi evento de la UD" loading="lazy" src="assets/images/pag6UD.jpg"/><p class="photo-caption">Gracias por acompañarme en este día ♡</p></div></div></div>
+<p>
+                            Al día siguiente tuve el evento de cohetería.
+                            Conseguimos el segundo puesto, aunque nuestro
+                            cohete decidió volar horizontalmente en lugar
+                            de seguir la trayectoria que habíamos imaginado.
+                            Una pequeña demostración de que la ingeniería
+                            también tiene sentido del humor jajaxdlol.
+                        </p>
+<p>
+                            Finalmente terminaron las clases y volvimos
+                            a tener más oportunidades de encontrarnos
+                            por las tardes. Me gusta poder recuperar
+                            esos momentos, salir juntas y volver a
+                            compartir tiempo sin tener que estar
+                            pendientes de tantas obligaciones escolares.
+                        </p>
+<p>
+                            Ahora estoy por comenzar el cursillo y no sé
+                            exactamente cuánto tiempo vamos a poder
+                            compartir como antes. Seguramente habrá días
+                            ocupados, horarios diferentes y momentos
+                            en los que no podamos vernos tanto como
+                            nos gustaría.
+                        </p>
+<p>
+                            Pero quiero que sepas que eso no cambia
+                            lo que siento por vos. No quiero que confundas
+                            mis ocupaciones con falta de cariño, ni que
+                            pienses que porque algunos días no puedo
+                            estar tan presente significa que dejaste
+                            de ser importante para mí.
+                        </p>
+<p>
+                            Al contrario, quiero agradecerte por haberme
+                            acompañado durante este año. Por tu paciencia,
+                            por tus gestos, por buscarme, por escucharme
+                            y por estar conmigo incluso en momentos
+                            en los que yo misma tenía demasiadas cosas
+                            en la cabeza.
+                        </p>
+<p>
+                            Este año tuvo sus complicaciones, sus
+                            preocupaciones y sus días difíciles.
+                            Pero tenerte en mi vida hizo que muchas
+                            cosas fueran un poquito más fáciles
+                            de llevar. Me ayudaste a no sufrir tanto,
+                            me diste motivos para sonreír y me regalaste
+                            recuerdos que quiero conservar durante
+                            muchísimo tiempo.
+                        </p><div class="memory-gallery"><div class="photo-area memory-photo"><div class="tape"></div><div class="polaroid"><img alt="Nuestra última foto en casa" loading="lazy" src="assets/images/pag6meme.jpg"/><p class="photo-caption">La última foto que nos tomamos, en una tarde llena de cariño ♡</p></div></div></div>
+</div>
+<p class="signature">
+                        Gracias por estar, incluso en los días en los que no podía estar tanto. ♡
+                    </p>
+</article>
+<!-- DEDICATORIA FINAL -->
+<article class="chapter" data-chapter="6">
+<div class="page-top">
+<span>UNA ÚLTIMA PÁGINA...</span>
+<span class="page-number">07</span>
+</div>
+<div class="final-content">
+<div class="final-flower">✿</div>
+<h2>Gracias por este año, mi Vilu</h2>
+<div class="separator">♡ ✧ ♡</div>
+<p>
+                            Si llegaste hasta acá, quiero que sepas que cada
+                            página de este libro fue hecha pensando en vos.
+                            Quería reunir algunos de nuestros recuerdos en
+                            un solo lugar, para que nunca se pierdan entre
+                            todos los días que van pasando.
+                        </p>
+<p>
+                            Sé que todavía nos quedan muchísimas cosas por vivir.
+                            Más salidas, más películas, más comidas,
+                            más conversaciones, más fotografías y seguramente
+                            muchas otras anécdotas que algún día vamos a
+                            recordar y contar entre risas.
+                        </p>
+<p>
+                            No sé exactamente qué nos espera en los próximos
+                            meses ni cómo van a cambiar nuestras rutinas,
+                            pero sí sé que quiero seguir construyendo
+                            esta historia con vos.
+                        </p>
+<p>
+                            Quiero que este pequeño libro sea un lugar
+                            al que puedas volver cuando me extrañes,
+                            cuando esté ocupada o cuando simplemente
+                            quieras recordar cuánto te amo.
+                            Que puedas abrirlo y encontrar un pedacito
+                            de nosotras en cada página.
+                        </p>
+<p>
+                            Gracias por aparecer en mi vida, por permitirme
+                            conocerte y por compartir conmigo tantos momentos.
+                            Gracias por ser mi compañera, por hacerme reír
+                            y por ayudarme a atravesar este año de una
+                            manera mucho más bonita.
+                        </p>
+<p>
+                            Me encanta nuestra historia, incluso con sus
+                            partes desordenadas, sus pequeños dramas,
+                            sus momentos vergonzosos y todas esas cosas
+                            que solamente nosotras entendemos.
+                        </p>
+<p>
+                            Y aunque este libro tenga una última página,
+                            lo nuestro no termina acá. Todavía tenemos
+                            muchísimas páginas en blanco esperando por nosotras.
+                        </p>
+<h3>Te amo muchísimo, mi Vilu. ♡</h3>
+<div class="final-flower">♡</div>
+<p class="handwritten">
+                            Con todo mi amor,<br/>
+                            tu estrellita, Gio.
+                        </p>
+</div>
+</article>
+<!-- NAVEGACIÓN -->
+<div class="navigation">
+<button class="nav-button back-button" id="previousPage">
+                        ← Anterior
+                    </button>
+<span class="page-indicator" id="pageIndicator">
+                        1 / 7
+                    </span>
+<button class="nav-button next-button" id="nextPage">
+                        Siguiente →
+                    </button>
+</div>
+<button class="close-book-button" id="closeBook">
+                    Cerrar el libro ♡
+                </button>
+</div>
+</section>
+<p class="bottom-message">
+            Nuestra historia todavía tiene muchas páginas por escribir...
+        </p>
+</main>
+<script src="script.js"></script>
+<script>
+try{let seen=JSON.parse(localStorage.getItem('gioVilu_adventures_visited')||'[]');if(!seen.includes(2)){seen.push(2);localStorage.setItem('gioVilu_adventures_visited',JSON.stringify(seen));}}catch(e){}
+</script>
+</body>
+</html>

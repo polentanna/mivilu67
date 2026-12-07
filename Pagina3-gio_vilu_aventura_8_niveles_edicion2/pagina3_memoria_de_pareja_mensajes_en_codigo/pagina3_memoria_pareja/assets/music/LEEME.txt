@@ -1,0 +1,6 @@
+MÚSICA DE LA PÁGINA 3
+
+Colocá tu archivo de música en esta carpeta con el nombre exacto: cancion.mp3
+Ruta esperada: assets/music/cancion.mp3
+El botón ♫ MÚSICA: OFF / ON activa y pausa esa canción.
+Los sonidos al voltear cartas y al completar parejas son efectos retro generados por el propio juego.

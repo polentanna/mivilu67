@@ -1,0 +1,13 @@
+MEMORIA DE PAREJA - GIO
+
+Abrí index.html en Chrome, Edge o Firefox.
+
+MENSAJES PERSONALIZABLES DESDE EL CÓDIGO
+1. Abrí el archivo script.js con un editor de texto (por ejemplo, Bloc de notas o VS Code).
+2. Al comienzo del archivo buscá el bloque const defaultMessages = { ... }.
+3. Cada recuerdo tiene una clave (you, vilu, cat, snoopy, mafalda, basket, solder y esp32) y tres frases dentro de corchetes.
+4. Reemplazá únicamente el texto entre comillas, conservando las comillas, comas y corchetes. Guardá el archivo.
+
+Cuando se encuentra una pareja, el juego muestra automáticamente UNA de sus tres frases, elegida al azar. Si volvés a jugar, intenta mostrar una frase distinta a la última que salió para ese mismo recuerdo. No hay que elegir entre tres botones ni editar desde la página.
+
+Mantené la carpeta assets junto a index.html y script.js. Las ilustraciones transparentes se muestran sobre el color de cada carta.

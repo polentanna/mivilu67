@@ -1,0 +1,27 @@
+PARA VOS, MI AMOR - EXPERIENCIA 01: TU ERES MI LUNA
+
+ARCHIVOS
+- index.html: estructura de la experiencia.
+- style.css: diseño y animaciones.
+- script.js: estrellas, mensajes, progreso y musica.
+- assets/music/: coloca aqui tu archivo MP3 y actualiza su nombre en index.html.
+
+COMO ABRIR
+1. Extrae la carpeta ParaVosMiAmor.
+2. Abre index.html con Chrome, Edge o Firefox.
+3. Pulsa las estrellas para descubrir sus mensajes.
+
+CAMBIOS DE ESTA VERSION
+- Las estrellas se numeran por orden de descubrimiento (01, 02, 03...), no por su posicion en pantalla.
+- Al descubrir una estrella, cambia visualmente a una estrella brillante con su numero de descubrimiento.
+- La ultima sorpresa NO aparece al tocar la decima estrella. Primero se muestra el mensaje de esa estrella y la sorpresa final aparece solamente al pulsar "Guardar en mi corazon".
+- La estrella fugaz es ahora un efecto visual y no abre mensajes inesperados.
+- Se utiliza una clave nueva de progreso (lunaStarsFound_v3) para evitar que datos guardados por versiones anteriores alteren la prueba.
+
+PERSONALIZACION
+En script.js puedes cambiar herName, yourName y los diez mensajes del arreglo CONFIG.stars.
+En index.html puedes cambiar la ruta del MP3 en el elemento audio.
+
+REINICIAR EL PROGRESO
+Esta version empieza con progreso limpio porque usa una clave nueva. Si mas adelante quieres reiniciar las estrellas, abre las herramientas del navegador > Consola y ejecuta:
+localStorage.removeItem('lunaStarsFound_v3'); location.reload();

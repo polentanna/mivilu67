@@ -1,0 +1,5 @@
+Descomprimí la carpeta pagina3_memoria_pareja y abrí index.html con Chrome, Edge o Firefox.
+
+Para personalizar las frases, abrí pagina3_memoria_pareja/script.js y editá el bloque const defaultMessages al comienzo del archivo. Cada pareja tiene tres textos. El juego elige uno automáticamente al acertar; en partidas siguientes intenta no repetir inmediatamente el último texto de esa pareja.
+
+No separes index.html, script.js, style.css ni la carpeta assets.
