@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Una carta para ti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Caveat:wght@400;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.adventure-menu-return{position:fixed;z-index:9999;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #a8758d88;border-radius:28px;background:rgba(33,27,43,.86);color:#e5d4da;text-decoration:none;font:500 12px "DM Sans",sans-serif;letter-spacing:.03em;backdrop-filter:blur(8px);box-shadow:0 5px 20px #100c1b55;transition:.2s}
+.adventure-menu-return:hover{background:#49344f;color:#f5edf0;transform:translateY(-2px)}
+@media(max-width:500px){.adventure-menu-return{top:9px;left:9px;padding:8px 12px;font-size:11px}}
+</style>
+</head>
+<body>
+<a class="adventure-menu-return" href="../index.html">♡ Volver a las aventuras</a>
+<!-- Destellos y corazones de fondo (solo adorno) -->
+<span class="deco" style="--x:7%;--y:14%;--d:0.0s">✦</span><span class="deco" style="--x:90%;--y:10%;--d:0.7s">♥</span><span class="deco" style="--x:18%;--y:45%;--d:1.4s">✧</span><span class="deco" style="--x:86%;--y:42%;--d:2.0999999999999996s">✿</span><span class="deco" style="--x:5%;--y:70%;--d:2.8s">♥</span><span class="deco" style="--x:93%;--y:74%;--d:3.5s">✦</span><span class="deco" style="--x:14%;--y:92%;--d:4.199999999999999s">✿</span><span class="deco" style="--x:80%;--y:92%;--d:4.8999999999999995s">✧</span><span class="deco" style="--x:50%;--y:5%;--d:5.6s">✦</span>
+<!-- Música: cambia el archivo en assets/music/ (ver README) -->
+<audio id="music" loop preload="auto" src="assets/music/musica.mp3"></audio>
+<!-- El botón de música aparece solo cuando la música empieza (al llegar la carta) -->
+<button class="music" id="musicBtn" type="button" aria-pressed="false" hidden>♪ Reproducir música</button>
+
+<!-- ===== MINIJUEGO: encestar para desbloquear la carta (js/game.js) ===== -->
+<section class="game" id="game" aria-label="Minijuego de baloncesto">
+  <!-- Fondo espacial (luna, estrellas, corazones): lo llena js/game.js -->
+  <div class="space" id="space" aria-hidden="true"><div class="moon"></div></div>
+  <canvas id="court"></canvas>
+  <div class="hud">
+    <p class="hud-title">Encesta 8 veces, dale, te espero</p>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <p class="hud-count" id="count" aria-live="polite">0 / 8</p>
+  </div>
+  <p class="hint" id="hint">Arrastra la pelota hacia atrás y suéltala para lanzar</p>
+  <p class="toast" id="toast" aria-live="polite"></p>
+</section>
+
+<!-- Aviso al terminar el juego -->
+<section class="arrival" id="arrival" hidden aria-live="polite">
+  <div class="arrival-card">
+    <span class="mail" aria-hidden="true">✉</span>
+    <h2>Llegó una carta</h2>
+    <p>Tiene tu nombre escrito, Vilu.</p>
+    <button type="button" id="openLetter">Abrir mi carta</button>
+  </div>
+</section>
+
+<main class="stage" id="stage" hidden>
+  <p class="to">Para Vilu</p>
+  <!-- Sobre -->
+  <button class="envelope" id="envelope" type="button" aria-label="Abrir el sobre">
+    <span class="env-back"></span>
+    <span class="env-letter"></span>
+    <span class="env-front"></span>
+    <span class="env-flap"></span>
+    <span class="seal">V</span>
+  </button>
+  <p class="tap" id="tap">Toca el sobre para abrirlo</p>
+  <button class="again" id="again" type="button" hidden>Leer la carta otra vez</button>
+</main>
+
+<!-- Carta ampliada -->
+<div class="reader" id="reader" hidden>
+  <article class="paper" id="paper" aria-label="Carta para Vilu">
+    <span class="corner c1" aria-hidden="true">✿</span><span class="corner c2" aria-hidden="true">❀</span><span class="corner c3" aria-hidden="true">❀</span><span class="corner c4" aria-hidden="true">✿</span>
+    <span class="flowers" aria-hidden="true">❦ ♥ ❦</span>
+    <h1>Mi querida Vilu67:</h1>
+    <div id="body"><!-- párrafos generados desde js/script.js --></div>
+    <p class="sign" id="sign">Tuya, ahora y siempre.</p>
+    <p class="dedic" id="dedic"><span class="orn" aria-hidden="true">✦ ♥ ✦</span>Para Vilu, el amor más bonito de mi vida.</p>
+    <button class="close" id="close" type="button">Guardar la carta</button>
+  </article>
+</div>
+<script src="js/script.js"></script>
+<script src="js/game.js"></script>
+<script>
+try{let seen=JSON.parse(localStorage.getItem('gioVilu_adventures_visited')||'[]');if(!seen.includes(6)){seen.push(6);localStorage.setItem('gioVilu_adventures_visited',JSON.stringify(seen));}}catch(e){}
+</script>
+</body>
+</html>
