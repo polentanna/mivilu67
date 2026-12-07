@@ -1,0 +1,250 @@
+/* ===== PÁGINA 5 · Jardín de 100 razones (identidad libro romántico) =====
+   Paleta: ciruela #30263D · violeta #49344F · malva #76536F · rosa apagado #A8758D · rosa empolvado #C69AAE
+           rosa papel #E5D4DA · papel claro #F5EDF0 · tinta #594A5C */
+:root{--plum:#30263D;--violet:#49344F;--mauve:#76536F;--rose:#A8758D;--dust:#C69AAE;--paper:#F5EDF0;--paper2:#E5D4DA;--ink:#594A5C;
+ --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .36 0 0 0 .14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+/* Fondo: resplandores ciruela/violeta repetidos a lo largo del jardín + niebla hacia el suelo */
+body{font-family:'DM Sans',system-ui,sans-serif;color:var(--paper);
+ background:radial-gradient(circle at 15% 25%,#76536F55,transparent 38%) 0 0/100% 1500px,radial-gradient(circle at 88% 70%,#765F8355,transparent 40%) 0 0/100% 1500px,linear-gradient(#30263D 0,#3a2b45 40%,#49344F 80%,#563a58 100%)}
+.progress{position:fixed;z-index:5;top:10px;left:50%;transform:translateX(-50%);width:min(92vw,370px);padding:8px 18px 9px;border-radius:12px;border:1px solid var(--rose);background:var(--grain),#30263Df2;box-shadow:0 6px 20px #0008;text-align:center;font-size:.85rem;color:var(--paper2)}
+.progress::before{content:"♥";margin-right:8px;color:var(--dust)}
+.bar{height:6px;border-radius:9px;background:#00000055;margin-top:6px;overflow:hidden;border:1px solid #76536F}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,#A8758D,#E5D4DA);transition:width .5s}
+.intro{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:90px 22px 30px;overflow:hidden}
+.intro::before{content:"";position:absolute;top:8%;left:50%;width:min(70vw,420px);aspect-ratio:1;margin-left:calc(min(70vw,420px)/-2);border-radius:50%;background:radial-gradient(circle,#C69AAE55,#A8758D22 45%,transparent 70%);z-index:0}
+.intro>*{position:relative;z-index:1}
+.intro h1{max-width:840px;font:italic 500 clamp(1.9rem,5.4vw,3.5rem)/1.25 'Playfair Display',Georgia,serif;color:var(--paper2);text-shadow:0 3px 26px #0009}
+.orn{margin-top:20px;color:var(--dust);letter-spacing:.2em;font-size:1.1rem}
+.sub{margin-top:8px;font:600 clamp(1.7rem,4.5vw,2.3rem) 'Caveat',cursive;color:var(--dust);transform:rotate(-1.5deg)}
+.hint{margin-top:12px;font-size:.92rem;opacity:.8}
+.arrow{margin-top:36px;font-size:2rem;color:var(--dust);animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(10px)}}
+.garden{position:relative;display:grid;grid-template-columns:repeat(3,1fr);gap:10px 18px;max-width:1020px;margin:0 auto;padding:30px 16px 60px}
+/* destellos / corazones decorativos entre las flores */
+.deco{position:absolute;z-index:0;color:var(--dust);opacity:.45;pointer-events:none;animation:twinkle 5s ease-in-out infinite}
+@keyframes twinkle{50%{opacity:.1;transform:scale(.6) rotate(25deg)}}
+.plant{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding-bottom:18px;opacity:0;transition:opacity .6s}
+.plant.in{opacity:1}
+.plant svg{width:min(130px,100%);height:auto;overflow:visible;transform-origin:50% 100%;transform:scale(.2) rotate(-6deg);transition:transform 1.3s cubic-bezier(.2,1.3,.4,1);filter:drop-shadow(0 6px 8px #0006)}
+.plant.in svg{transform:scale(var(--s,1)) rotate(0)}
+.plant .head{opacity:0;transform-box:fill-box;transform-origin:center;transform:scale(.1);transition:transform 1s .6s cubic-bezier(.2,1.5,.4,1),opacity .6s .6s}
+.plant.in .head{opacity:1;transform:scale(1)}
+.plant.in svg{animation:sway 6s ease-in-out 2s infinite alternate}
+@keyframes sway{from{transform:scale(var(--s,1)) rotate(-2deg)}to{transform:scale(var(--s,1)) rotate(2deg)}}
+/* número: sello redondo que se superpone a la nota */
+.num{position:relative;z-index:2;margin-top:-6px;margin-bottom:-14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--violet);border:2px solid var(--dust);box-shadow:0 0 0 3px #30263D,0 3px 8px #0008;font:500 .85rem 'Playfair Display',serif;color:var(--paper2)}
+/* razón: nota de papel con cinta */
+.reason{position:relative;margin-top:8px;max-width:250px;padding:22px 14px 14px;border-radius:3px;color:var(--ink);background:var(--grain),var(--paper);box-shadow:0 8px 18px #0008;font:500 1.3rem/1.15 'Caveat',cursive;transform:rotate(var(--r,-1.5deg))}
+.reason::before{content:"";position:absolute;top:-8px;left:50%;width:46px;height:16px;margin-left:-23px;transform:rotate(3deg);background:repeating-linear-gradient(90deg,#C69AAEcc 0 5px,#A8758Dcc 5px 10px);opacity:.85}
+.plant:nth-child(4n+1){--r:-2deg}.plant:nth-child(4n+2){--r:1.5deg}.plant:nth-child(4n+3){--r:-.8deg}.plant:nth-child(4n){--r:2.2deg}
+.final{position:relative;min-height:100vh;display:grid;place-items:center;padding:40px 18px;overflow:hidden}
+.final::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-120px;height:260px;border-radius:50% 50% 0 0;background:radial-gradient(ellipse at 50% 0,#5C7A6B66,#30263D 70%)}
+.final-card{position:relative;z-index:1;max-width:580px;text-align:center;padding:46px 32px;border-radius:4px;color:var(--ink);background:var(--grain),var(--paper);box-shadow:0 18px 60px #000a;opacity:0;transform:translateY(30px) rotate(-1deg) scale(.96);transition:all 1.4s}
+.final-card::before{content:"";position:absolute;inset:10px;border:1px solid var(--dust);outline:1px solid #C69AAE88;outline-offset:3px;border-radius:2px;pointer-events:none}
+.final.in .final-card{opacity:1;transform:rotate(-.6deg)}
+.final h2{font:italic 500 clamp(1.7rem,5vw,2.3rem)/1.25 'Playfair Display',Georgia,serif;color:var(--mauve)}
+.final p{margin-top:18px;font:500 1.45rem/1.4 'Caveat',cursive}
+.final .orn{margin-top:14px;color:var(--rose)}
+.sign{font:600 2.1rem 'Caveat',cursive!important;color:var(--mauve)}
+#toTop{margin-top:22px;padding:11px 26px;border:1px solid var(--dust);border-radius:99px;background:var(--mauve);color:var(--paper);font:500 .95rem 'DM Sans',sans-serif;cursor:pointer;transition:background .25s}
+#toTop:hover{background:var(--violet)}
+.petals{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:4}
+.petals i{position:absolute;top:-30px;width:14px;height:18px;border-radius:70% 0 70% 0;background:#C69AAE;opacity:.8;animation:fall linear forwards}
+@keyframes fall{to{transform:translate(var(--dx),110vh) rotate(540deg)}}
+.music{position:fixed;bottom:14px;right:14px;z-index:6;padding:9px 16px;border:1px solid var(--rose);border-radius:99px;background:var(--grain),#49344Fee;color:var(--paper2);font:500 .85rem 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 3px 12px #0008;transition:background .25s}
+.music:hover{background:var(--mauve)}
+.music.on{background:var(--rose);color:var(--plum)}
+@media(max-width:700px){.garden{grid-template-columns:repeat(2,1fr)}.reason{font-size:1.15rem}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.plant{opacity:1}.plant svg{transform:scale(var(--s,1))}.plant .head{opacity:1;transform:none}.final-card{opacity:1;transform:none}}
+
+
+/* ===== DETALLES BOTÁNICOS EXTRA · edición estética ===== */
+body{
+  background:
+    radial-gradient(ellipse at 8% 12%, #A8758D30 0 2%, transparent 34%),
+    radial-gradient(ellipse at 92% 28%, #C69AAE24 0 3%, transparent 36%),
+    radial-gradient(ellipse at 18% 72%, #765F8338 0 2%, transparent 32%),
+    radial-gradient(ellipse at 84% 88%, #A8758D30 0 2%, transparent 35%),
+    linear-gradient(155deg,#292236 0%,#382941 34%,#49344F 70%,#563A58 100%);
+  background-attachment:fixed;
+}
+body::before, body::after{
+  content:"";
+  position:fixed;
+  inset:0;
+  pointer-events:none;
+  z-index:0;
+}
+body::before{
+  opacity:.25;
+  background-image:
+    radial-gradient(circle at 12% 22%,#E5D4DA 0 1px,transparent 2px),
+    radial-gradient(circle at 76% 18%,#C69AAE 0 1.5px,transparent 2.5px),
+    radial-gradient(circle at 43% 66%,#E5D4DA 0 1px,transparent 2px),
+    radial-gradient(circle at 88% 78%,#C69AAE 0 1.5px,transparent 2.5px);
+  background-size:170px 190px,230px 260px,190px 220px,260px 240px;
+}
+body::after{
+  opacity:.12;
+  background:repeating-linear-gradient(115deg,transparent 0 90px,#E5D4DA10 91px 92px,transparent 93px 180px);
+}
+.intro,.garden,.final{isolation:isolate}
+.intro::after{
+  content:"❦                         ✿                         ❦";
+  position:absolute;
+  bottom:5%;
+  left:0;right:0;
+  color:#C69AAE;
+  opacity:.18;
+  font:clamp(2rem,7vw,5rem) Georgia,serif;
+  letter-spacing:1.2rem;
+  white-space:pre;
+  pointer-events:none;
+}
+.garden{
+  max-width:1120px;
+  padding-top:54px;
+  padding-bottom:90px;
+  background:
+    radial-gradient(ellipse at 50% 10%,#C69AAE0D,transparent 55%),
+    radial-gradient(ellipse at 50% 90%,#A8758D12,transparent 58%);
+}
+.garden::before,.garden::after{
+  content:"";
+  position:absolute;
+  z-index:0;
+  top:2%;bottom:2%;
+  width:clamp(24px,5vw,58px);
+  opacity:.32;
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse 42% 9% at 50% 8%,#91A98C 0 60%,transparent 64%),
+    radial-gradient(ellipse 42% 9% at 50% 22%,#78977F 0 60%,transparent 64%),
+    radial-gradient(ellipse 42% 9% at 50% 36%,#91A98C 0 60%,transparent 64%),
+    radial-gradient(ellipse 42% 9% at 50% 50%,#78977F 0 60%,transparent 64%),
+    radial-gradient(ellipse 42% 9% at 50% 64%,#91A98C 0 60%,transparent 64%),
+    radial-gradient(ellipse 42% 9% at 50% 78%,#78977F 0 60%,transparent 64%),
+    radial-gradient(ellipse 42% 9% at 50% 92%,#91A98C 0 60%,transparent 64%);
+  filter:blur(.2px);
+}
+.garden::before{left:0;transform:rotate(-12deg)}
+.garden::after{right:0;transform:rotate(12deg) scaleX(-1)}
+.plant{padding:8px 4px 24px}
+.plant svg{
+  width:min(146px,100%);
+  filter:drop-shadow(0 9px 9px #160F2066) drop-shadow(0 0 12px #C69AAE12);
+}
+.plant .head{
+  filter:drop-shadow(0 1px 2px #30263D55);
+}
+.plant.in svg{animation:sway 7s ease-in-out 2s infinite alternate}
+.reason{
+  border:1px solid #C69AAE88;
+  box-shadow:0 10px 22px #160F2077, inset 0 0 0 3px #FFFFFF55;
+  background:
+    linear-gradient(135deg,#FFFFFF35,transparent 40%),
+    var(--grain),var(--paper);
+}
+.reason::after{
+  content:"✧";
+  position:absolute;
+  right:8px;bottom:4px;
+  color:#A8758D88;
+  font:1rem Georgia,serif;
+}
+.num{box-shadow:0 0 0 3px #30263D,0 4px 12px #0009,inset 0 0 0 1px #E5D4DA55}
+.deco{ text-shadow:0 0 12px #E5D4DA88; }
+.deco:nth-of-type(4n){color:#E5D4DA}
+.final{
+  background:
+    radial-gradient(ellipse at 15% 80%,#A8758D22,transparent 40%),
+    radial-gradient(ellipse at 85% 20%,#C69AAE20,transparent 40%);
+}
+.final::before{
+  content:"✿  ❧  ✦  ❧  ✿";
+  position:absolute;
+  top:8%;left:0;right:0;
+  text-align:center;
+  color:#C69AAE;
+  opacity:.22;
+  font:clamp(2rem,6vw,4rem) Georgia,serif;
+  letter-spacing:.7rem;
+  pointer-events:none;
+}
+.final-card{
+  border:1px solid #C69AAE88;
+  box-shadow:0 20px 70px #130D1D99,0 0 45px #C69AAE18;
+}
+.final-card::after{
+  content:"❦";
+  position:absolute;
+  left:50%;bottom:-24px;
+  transform:translateX(-50%);
+  padding:0 14px;
+  background:var(--paper);
+  color:var(--rose);
+  font:2rem Georgia,serif;
+}
+.petals i{
+  box-shadow:inset -2px -2px 3px #76536F55,0 2px 5px #1B132455;
+}
+.music{
+  backdrop-filter:blur(8px);
+}
+@media(max-width:700px){
+  .garden{gap:12px 8px;padding-left:10px;padding-right:10px}
+  .plant svg{width:min(124px,100%)}
+  .reason{padding:20px 11px 14px}
+  .intro::after{letter-spacing:.25rem}
+}
+
+/* ===== Corrección de desbordamiento horizontal ===== */
+html, body{
+  width:100%;
+  max-width:100%;
+  overflow-x:clip;
+}
+@supports not (overflow:clip){
+  html, body{overflow-x:hidden}
+}
+.garden{
+  width:100%;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+}
+.garden > *, .plant, .reason, .final-card{
+  min-width:0;
+  max-width:100%;
+}
+.intro::after{
+  max-width:100%;
+  overflow:hidden;
+  white-space:normal;
+  letter-spacing:clamp(.1rem,1.2vw,.7rem);
+}
+.final::before{
+  max-width:100%;
+  padding-inline:12px;
+  box-sizing:border-box;
+  overflow:hidden;
+  letter-spacing:clamp(.1rem,1.5vw,.7rem);
+}
+@media(max-width:700px){
+  .garden{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .reason{overflow-wrap:anywhere}
+}
+
+
+/* ===== Centrar la última razón debajo de la número 98 ===== */
+.garden > .plant:nth-of-type(100){
+  grid-column:2;
+  justify-self:center;
+}
+@media(max-width:700px){
+  .garden > .plant:nth-of-type(100){
+    grid-column:1 / -1;
+    justify-self:center;
+    width:min(100%, 320px);
+  }
+}

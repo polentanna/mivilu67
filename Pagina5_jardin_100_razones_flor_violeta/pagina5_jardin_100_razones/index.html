@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un jardín con 100 razones para amarte</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,500&family=Caveat:wght@500;600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<style>
+.adventure-menu-return{position:fixed;z-index:9999;top:14px;left:14px;display:inline-flex;align-items:center;gap:8px;padding:10px 15px;border:1px solid #a8758d88;border-radius:28px;background:rgba(33,27,43,.86);color:#e5d4da;text-decoration:none;font:500 12px "DM Sans",sans-serif;letter-spacing:.03em;backdrop-filter:blur(8px);box-shadow:0 5px 20px #100c1b55;transition:.2s}
+.adventure-menu-return:hover{background:#49344f;color:#f5edf0;transform:translateY(-2px)}
+@media(max-width:500px){.adventure-menu-return{top:9px;left:9px;padding:8px 12px;font-size:11px}}
+</style>
+</head>
+<body>
+<a class="adventure-menu-return" href="../../index.html">♡ Volver a las aventuras</a>
+<!-- Música: pon tu archivo en assets/music/ con el nombre musica.mp3 (también acepta .m4a, .ogg o .wav). Ver README -->
+<audio id="music" loop preload="auto">
+  <source src="assets/music/musica.mp3" type="audio/mpeg">
+  <source src="assets/music/musica.m4a" type="audio/mp4">
+  <source src="assets/music/musica.ogg" type="audio/ogg">
+  <source src="assets/music/musica.wav" type="audio/wav">
+</audio>
+<button class="music" id="musicBtn" type="button" aria-pressed="false">♪ Reproducir música</button>
+
+<!-- Indicador de progreso fijo -->
+<div class="progress" aria-live="polite">
+  <span id="pText">Razones descubiertas: 0 / 100</span>
+  <div class="bar"><i id="pBar"></i></div>
+</div>
+
+<header class="intro">
+  <h1>Si pudiera explicarte cuánto te amo, necesitaría un jardín entero...</h1>
+  <div class="orn" aria-hidden="true">❦ &nbsp;✦&nbsp; ♥ &nbsp;✦&nbsp; ❦</div>
+  <p class="sub">100 razones por las que te amo</p>
+  <p class="hint">Desciende despacio, Vilu. El jardín florece contigo.</p>
+  <div class="arrow" aria-hidden="true">&#8595;</div>
+</header>
+
+<!-- Las 100 flores se generan desde js/script.js -->
+<main class="garden" id="garden"></main>
+
+<section class="final" id="final">
+  <div class="final-card">
+    <h2>Y así, florece mi jardín entero</h2>
+    <p>Cien razones, Vilu, y aun así me quedo corta.<br>Cada una es una flor; tú eres la primavera que las hizo nacer.</p>
+    <div class="orn" aria-hidden="true">✿ ♥ ✿</div>
+    <p class="sign">Para ti, hoy y siempre.</p>
+    <button id="toTop" type="button">Volver al principio</button>
+  </div>
+</section>
+<div class="petals" id="petals" aria-hidden="true"></div>
+<script src="js/script.js"></script>
+<script>
+try{let seen=JSON.parse(localStorage.getItem('gioVilu_adventures_visited')||'[]');if(!seen.includes(5)){seen.push(5);localStorage.setItem('gioVilu_adventures_visited',JSON.stringify(seen));}}catch(e){}
+</script>
+</body>
+</html>
